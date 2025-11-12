@@ -1,0 +1,15 @@
+{
+  "equation_id": "Inflamation_Index_20251009_223555",
+  "equation_name": "Inflamation Index",
+  "equation": "B14-B9",
+  "original_equation": "B15-B10",
+  "description": "quantify inflamation",
+  "researcher_notes": "",
+  "colormap": "Reds",
+  "timestamp": "20251009_223555",
+  "status": "available",
+  "created_by": "researcher",
+  "band_conversion": "researcher_to_doctor",
+  "last_used": "2025-10-09T22:47:13.224498",
+  "usage_count": 3
+}

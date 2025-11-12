@@ -1,0 +1,15 @@
+ENVI
+description = {hemotrail}
+sensor type = MQ022HG-IM-SM4X4-VIS
+samples = 512
+lines = 256
+bands = 16
+header offset = 0
+file type = ENVI Standard
+data type = 4
+interleave = bsq
+byte order = 0
+wavelength units = Nanometers
+wavelength = { 464.50, 468.40, 476.90, 486.70, 501.70, 514.90, 529.90, 541.10, 565.90, 577.80, 590.60, 601.80, 614.40, 626.10, 633.60, 641.20 }
+acquisition time = 2025-10-08 23:43:39
+default bands = {10, 14, 4}
